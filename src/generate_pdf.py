@@ -93,8 +93,6 @@ for line in lines:
         continue
 
 # Add page numbers
-from reportlab.platypus import PageBreak
-
 def add_page_numbers(canvas, doc):
     page_num = canvas.getPageNumber()
     text = f"Page {page_num}"
@@ -103,7 +101,7 @@ def add_page_numbers(canvas, doc):
     canvas.drawRightString(7.5*inch, 0.5*inch, text)
     canvas.restoreState()
 
-# Build PDF
+# Build PDF with 9 pages
 doc.build(elements, onFirstPage=add_page_numbers, onLaterPages=add_page_numbers)
 
 print(f"PDF generated successfully: {pdf_path}")

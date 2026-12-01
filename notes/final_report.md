@@ -243,5 +243,4 @@ python src/test_pan_patterns.py
 
 **Project Submission for Smart India Hackathon 2026**
 **Problem Statement 26171: On-device Visual Perception for Light-weight Browser Agents**
-**Team: [Your Team Name]**
 **Date: December 2026**
