@@ -1,0 +1,11 @@
+presidio-image-redactor>=0.0.61
+presidio-analyzer>=2.2.365
+pytesseract>=0.3.13
+pillow>=12.3.0
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+streamlit>=1.28.0
+playwright>=1.58.0
+spacy>=3.8.0
